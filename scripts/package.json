@@ -1,0 +1,15 @@
+{
+  "name": "follow-finance-scripts",
+  "version": "1.0.0",
+  "description": "Zero-dependency feed fetcher and digest preparer for the follow-finance Agent Skill",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "generate": "node generate-feed.js",
+    "prepare-digest": "node prepare-digest.js",
+    "prepare-digest:live": "node prepare-digest.js --live"
+  },
+  "license": "MIT"
+}

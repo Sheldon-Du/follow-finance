@@ -1,0 +1,39 @@
+name: Generate Follow Finance Feeds
+
+on:
+  schedule:
+    # Daily at 22:00 UTC (06:00 Asia/Shanghai / 17:00 US Eastern)
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate central feeds
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: node scripts/generate-feed.js
+
+      - name: Commit and push updated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed-blogs.json feed-podcasts.json feed-youtube.json feed-x.json state-feed.json
+          if git diff --cached --quiet; then
+            echo "No feed changes to commit."
+          else
+            git commit -m "chore(feed): update daily finance feeds [skip ci]"
+            git push
+          fi

@@ -1,0 +1,265 @@
+{
+  "blogs": [
+    {
+      "name": "Apricitas Economics",
+      "author": "Joseph Politano",
+      "role": "Macroeconomist & Data Journalist",
+      "region": "global",
+      "category": "macro-data",
+      "rssUrl": "https://www.apricitas.io/feed",
+      "siteUrl": "https://www.apricitas.io"
+    },
+    {
+      "name": "Chartbook",
+      "author": "Adam Tooze",
+      "role": "Economic Historian, Columbia University",
+      "region": "global",
+      "category": "geopolitics-macro",
+      "rssUrl": "https://adamtooze.substack.com/feed",
+      "siteUrl": "https://adamtooze.substack.com"
+    },
+    {
+      "name": "Doomberg",
+      "author": "Doomberg",
+      "role": "Energy, Commodities & Macro Research Team",
+      "region": "global",
+      "category": "energy-commodities",
+      "rssUrl": "https://doomberg.substack.com/feed",
+      "siteUrl": "https://doomberg.substack.com"
+    },
+    {
+      "name": "The Overshoot",
+      "author": "Matthew C. Klein",
+      "role": "Macroeconomist & Co-author of Trade Wars Are Class Wars",
+      "region": "global",
+      "category": "global-trade-flows",
+      "rssUrl": "https://theovershoot.co/feed",
+      "siteUrl": "https://theovershoot.co"
+    },
+    {
+      "name": "The Macro Compass",
+      "author": "Alfonso Peccatiello",
+      "role": "Former Head of $20B Fixed Income Portfolio",
+      "region": "global",
+      "category": "liquidity-bonds",
+      "rssUrl": "https://themacrocompass.substack.com/feed",
+      "siteUrl": "https://themacrocompass.substack.com"
+    },
+    {
+      "name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "role": "Director of Institutional Asset Management, Ritholtz Wealth",
+      "region": "global",
+      "category": "asset-allocation",
+      "rssUrl": "https://awealthofcommonsense.com/feed/",
+      "siteUrl": "https://awealthofcommonsense.com"
+    },
+    {
+      "name": "Musings on Markets",
+      "author": "Aswath Damodaran",
+      "role": "Professor of Finance, NYU Stern",
+      "region": "global",
+      "category": "valuation",
+      "rssUrl": "https://aswathdamodaran.blogspot.com/feeds/posts/default",
+      "siteUrl": "https://aswathdamodaran.blogspot.com"
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Odd Lots",
+      "hosts": "Joe Weisenthal & Tracy Alloway (Bloomberg)",
+      "region": "global",
+      "category": "markets-plumbing",
+      "rssUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
+      "url": "https://www.bloomberg.com/oddlots"
+    },
+    {
+      "name": "Acquired",
+      "hosts": "Ben Gilbert & David Rosenthal",
+      "region": "global",
+      "category": "company-playbooks",
+      "rssUrl": "https://feeds.transistor.fm/acquired",
+      "url": "https://www.acquired.fm"
+    },
+    {
+      "name": "Macro Musings",
+      "hosts": "David Beckworth (Mercatus Center)",
+      "region": "global",
+      "category": "monetary-policy",
+      "rssUrl": "https://rss.libsyn.com/shows/138806/destinations/865793.xml",
+      "url": "https://www.mercatus.org/macro-musings"
+    },
+    {
+      "name": "Macro Voices",
+      "hosts": "Erik Townsend",
+      "region": "global",
+      "category": "global-macro-commodities",
+      "rssUrl": "https://feeds.feedburner.com/MacroVoices",
+      "url": "https://www.macrovoices.com"
+    },
+    {
+      "name": "Animal Spirits",
+      "hosts": "Ben Carlson & Michael Batnick (The Compound)",
+      "region": "global",
+      "category": "markets-behavior",
+      "rssUrl": "https://feeds.megaphone.fm/TCP6464651487",
+      "url": "https://animalspiritspod.com"
+    },
+    {
+      "name": "The Compound and Friends",
+      "hosts": "Josh Brown & Michael Batnick",
+      "region": "global",
+      "category": "wall-street-roundtable",
+      "rssUrl": "https://feeds.megaphone.fm/TCP4771071679",
+      "url": "https://www.thecompoundnews.com"
+    },
+    {
+      "name": "The Real Eisman Playbook",
+      "hosts": "Steve Eisman",
+      "region": "global",
+      "category": "equities-macro",
+      "rssUrl": "https://rss.libsyn.com/shows/633424/destinations/5592589.xml",
+      "url": "https://www.youtube.com/@TheRealEismanPlaybook"
+    },
+    {
+      "name": "知行小酒馆",
+      "hosts": "有知有行",
+      "region": "cn",
+      "category": "cn-asset-allocation",
+      "rssUrl": "https://feed.xyzfm.space/j8yp8gxkmgqr",
+      "url": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216"
+    },
+    {
+      "name": "面基",
+      "hosts": "半拿铁 / 面基主创",
+      "region": "cn",
+      "category": "cn-investing-interviews",
+      "rssUrl": "https://feed.xyzfm.space/6hpdgggtxpxb",
+      "url": "https://www.xiaoyuzhoufm.com"
+    },
+    {
+      "name": "投资世界",
+      "hosts": "投资世界主创",
+      "region": "cn",
+      "category": "cn-global-macro",
+      "rssUrl": "https://feed.xyzfm.space/pmvgeeabmdr9",
+      "url": "https://www.xiaoyuzhoufm.com"
+    }
+  ],
+  "youtube": [
+    {
+      "name": "Patrick Boyle On Finance",
+      "host": "Patrick Boyle",
+      "role": "Former Hedge Fund Manager & Professor of Finance",
+      "region": "global",
+      "category": "markets-quant-history",
+      "channelId": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCASM0cgfkJxQ1ICmRilfHLw",
+      "url": "https://www.youtube.com/@PBoyle"
+    },
+    {
+      "name": "Ben Felix",
+      "host": "Ben Felix",
+      "role": "Portfolio Manager, PWL Capital",
+      "region": "global",
+      "category": "evidence-based-investing",
+      "channelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOErWFfNOQzXsgE7f5S_ULw",
+      "url": "https://www.youtube.com/@BenFelixCSI"
+    },
+    {
+      "name": "The Plain Bagel",
+      "host": "Richard Coffin, CFA",
+      "role": "Investment Analyst & CFA Charterholder",
+      "region": "global",
+      "category": "financial-literacy",
+      "channelId": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFCEuCsyWP0YkP3CZ3Mr01Q",
+      "url": "https://www.youtube.com/@ThePlainBagel"
+    },
+    {
+      "name": "小Lin说",
+      "host": "Lindsay (小Lin说)",
+      "role": "Former Wall Street Finance Analyst & Educator",
+      "region": "cn",
+      "category": "cn-global-macro",
+      "channelId": "UClq1oF_XReK0VrtzDr-2udA",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UClq1oF_XReK0VrtzDr-2udA",
+      "url": "https://www.youtube.com/@xiao_lin_shuo"
+    }
+  ],
+  "x_accounts": [
+    {
+      "name": "Matt Levine",
+      "handle": "matt_levine",
+      "role": "Bloomberg Opinion Columnist (Money Stuff)",
+      "region": "global"
+    },
+    {
+      "name": "Joe Weisenthal",
+      "handle": "thestalwart",
+      "role": "Co-host of Bloomberg Odd Lots",
+      "region": "global"
+    },
+    {
+      "name": "Tracy Alloway",
+      "handle": "tracyalloway",
+      "role": "Co-host of Bloomberg Odd Lots",
+      "region": "global"
+    },
+    {
+      "name": "Alfonso Peccatiello",
+      "handle": "MacroAlf",
+      "role": "Founder of The Macro Compass",
+      "region": "global"
+    },
+    {
+      "name": "Lyn Alden",
+      "handle": "LynAldenContact",
+      "role": "Founder of Lyn Alden Investment Strategy",
+      "region": "global"
+    },
+    {
+      "name": "Claudia Sahm",
+      "handle": "ClaudiaSahm",
+      "role": "Former Federal Reserve Economist & Creator of the Sahm Rule",
+      "region": "global"
+    },
+    {
+      "name": "Aswath Damodaran",
+      "handle": "AswathDamodaran",
+      "role": "Professor of Finance, NYU Stern",
+      "region": "global"
+    },
+    {
+      "name": "Adam Tooze",
+      "handle": "adam_tooze",
+      "role": "Economic Historian at Columbia University & Author of Chartbook",
+      "region": "global"
+    },
+    {
+      "name": "Doomberg",
+      "handle": "DoombergT",
+      "role": "Energy, Commodities & Macro Research Collective",
+      "region": "global"
+    },
+    {
+      "name": "Patrick Boyle",
+      "handle": "PatrickEBoyle",
+      "role": "Former Hedge Fund Manager & Finance Professor",
+      "region": "global"
+    },
+    {
+      "name": "Ben Felix",
+      "handle": "benjaminwfelix",
+      "role": "Portfolio Manager at PWL Capital",
+      "region": "global"
+    },
+    {
+      "name": "Global Markets Investor",
+      "handle": "GlobalMktInvestor",
+      "role": "Cross-Asset Macro & Capital Flows Data",
+      "region": "global"
+    }
+  ]
+}
