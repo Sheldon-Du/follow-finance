@@ -27,7 +27,7 @@
 
 ---
 
-## 内置精选信源（共 33 个，全部经实测连通）
+## 内置精选信源（共 35 个，全部经实测连通）
 
 ### 宏观研究与财经专栏（7 个实测 RSS / Atom 源）
 
@@ -41,7 +41,7 @@
 | [A Wealth of Common Sense](https://awealthofcommonsense.com) | Ben Carlson（Ritholtz Wealth） | 长期市场历史数据、资产配置与行为金融 |
 | [Musings on Markets](https://aswathdamodaran.blogspot.com) | Aswath Damodaran（纽约大学“估值教父”） | 股权风险溢价、公司估值框架与财报拆解 |
 
-### 头部财经播客（10 个实测 RSS 源：7 档全球 + 3 档中文）
+### 头部财经播客（11 个实测 RSS 源：7 档全球 + 4 档中文）
 
 | 节目名称 | 主持人 / 出品方 | 区域 | 核心特色 |
 |---|---|---|---|
@@ -52,18 +52,20 @@
 | **Animal Spirits** | Ben Carlson & Michael Batnick | Global | 美股动态、投资心理与财富管理常识 |
 | **The Compound and Friends** | Josh Brown & Michael Batnick | Global | 华尔街财富管理实战派周度圆桌 |
 | **The Real Eisman Playbook** | Steve Eisman（《大空头》原型） | Global | 美股核心交易逻辑与行业格局复盘 |
-| **知行小酒馆** | 有知有行 | CN | 资产配置、长期主义与普通人的财务安全 |
-| **面基** | 面基主创 | CN | 基金经理与一线投资人的长深度访谈 |
-| **投资世界** | 投资世界主创 | CN | 全球宏观大变局与跨市场投资对谈 |
+| **声动早咖啡** | 声动活泼 | CN | 头部日更商业、科技与全球财经晨间简报 |
+| **商业就是这样** | 声动活泼 / 第一财经 | CN | 深度拆解商业公司、产业链与宏观趋势 |
+| **Gooaye 股癌** | 谢孟恭（Gooaye） | CN | 华语高人气美股、半导体与全球市场实战评论 |
+| **游庭皓的财经皓角** | 游庭皓 | CN | 日更全球宏观周期、利率与大类资产逻辑拆解 |
 
-### YouTube 财经硬核频道（4 个实测 Atom 源）
+### YouTube 财经硬核频道（5 个实测 Atom 源）
 
 | 频道 | 主理人 | 区域 | 内容方向 |
 |---|---|---|---|
 | [Patrick Boyle On Finance](https://www.youtube.com/@PBoyle) | Patrick Boyle（前对冲基金经理/教授） | Global | 量化视角、金融危机与宏观数据冷幽默拆解 |
 | [Ben Felix](https://www.youtube.com/@BenFelixCSI) | Ben Felix（PWL Capital 投资经理） | Global | 循证投资、因子模型与学术金融论文解读 |
 | [The Plain Bagel](https://www.youtube.com/@ThePlainBagel) | Richard Coffin（CFA） | Global | 理性金融科普与市场机制剖析 |
-| [小Lin说](https://www.youtube.com/@xiao_lin_shuo) | 小Lin说 | CN | 高穿透力的全球宏观经济与金融事件拆解 |
+| [小Lin说](https://www.youtube.com/channel/UCilwQlk62k1z7aUEZPOB6yw) | 小Lin说 | CN | 高穿透力的全球宏观经济与金融事件拆解 |
+| [美投讲美股](https://www.youtube.com/channel/UCBUH38E0ngqvmTqdchWunwQ) | 美投君 | CN | 美股财报、宏观趋势与投资复盘 |
 
 ### FinTwit / X 精选名单（12 个分析师账号）
 
@@ -129,7 +131,7 @@ node scripts/prepare-digest.js --live --region=cn
 follow-finance/
 ├── SKILL.md                          # Agent Skills 入口规范与执行协议
 ├── config/
-│   ├── default-sources.json          # 33 个实测可用的财经信源清单
+│   ├── default-sources.json          # 35 个实测可用的财经信源清单
 │   └── config-schema.json            # ~/.follow-finance/config.json 配置规范
 ├── prompts/                          # 可自定义的提炼与双语翻译 Prompt
 ├── scripts/

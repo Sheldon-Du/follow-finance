@@ -122,28 +122,36 @@
       "url": "https://www.youtube.com/@TheRealEismanPlaybook"
     },
     {
-      "name": "知行小酒馆",
-      "hosts": "有知有行",
+      "name": "声动早咖啡",
+      "hosts": "声动活泼",
       "region": "cn",
-      "category": "cn-asset-allocation",
-      "rssUrl": "https://feed.xyzfm.space/j8yp8gxkmgqr",
-      "url": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216"
+      "category": "cn-business-macro-daily",
+      "rssUrl": "https://www.ximalaya.com/album/51076156.xml",
+      "url": "https://www.ximalaya.com/album/51076156"
     },
     {
-      "name": "面基",
-      "hosts": "半拿铁 / 面基主创",
+      "name": "商业就是这样",
+      "hosts": "声动活泼 / 第一财经",
       "region": "cn",
-      "category": "cn-investing-interviews",
-      "rssUrl": "https://feed.xyzfm.space/6hpdgggtxpxb",
-      "url": "https://www.xiaoyuzhoufm.com"
+      "category": "cn-business-analysis",
+      "rssUrl": "https://www.ximalaya.com/album/46587439.xml",
+      "url": "https://www.ximalaya.com/album/46587439"
     },
     {
-      "name": "投资世界",
-      "hosts": "投资世界主创",
+      "name": "Gooaye 股癌",
+      "hosts": "谢孟恭 (Gooaye)",
       "region": "cn",
-      "category": "cn-global-macro",
-      "rssUrl": "https://feed.xyzfm.space/pmvgeeabmdr9",
-      "url": "https://www.xiaoyuzhoufm.com"
+      "category": "cn-us-equities-semiconductors",
+      "rssUrl": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "url": "https://www.youtube.com/@Gooaye"
+    },
+    {
+      "name": "游庭皓的财经皓角",
+      "hosts": "游庭皓",
+      "region": "cn",
+      "category": "cn-global-macro-daily",
+      "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:735679489/sounds.rss",
+      "url": "https://soundcloud.com/user-735679489"
     }
   ],
   "youtube": [
@@ -183,9 +191,19 @@
       "role": "Former Wall Street Finance Analyst & Educator",
       "region": "cn",
       "category": "cn-global-macro",
-      "channelId": "UClq1oF_XReK0VrtzDr-2udA",
-      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UClq1oF_XReK0VrtzDr-2udA",
-      "url": "https://www.youtube.com/@xiao_lin_shuo"
+      "channelId": "UCilwQlk62k1z7aUEZPOB6yw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCilwQlk62k1z7aUEZPOB6yw",
+      "url": "https://www.youtube.com/channel/UCilwQlk62k1z7aUEZPOB6yw"
+    },
+    {
+      "name": "美投讲美股",
+      "host": "美投君",
+      "role": "US Equities & Macro Research Analyst",
+      "region": "cn",
+      "category": "cn-us-equities",
+      "channelId": "UCBUH38E0ngqvmTqdchWunwQ",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBUH38E0ngqvmTqdchWunwQ",
+      "url": "https://www.youtube.com/channel/UCBUH38E0ngqvmTqdchWunwQ"
     }
   ],
   "x_accounts": [

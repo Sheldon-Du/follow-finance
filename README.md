@@ -27,7 +27,7 @@ Financial social media is flooded with engagement bait - weekly "everything is c
 
 ---
 
-## Curated Sources (33 Verified Sources)
+## Curated Sources (35 Verified Sources)
 
 ### Newsletters & Macro Research (7 Live RSS/Atom Feeds)
 
@@ -41,7 +41,7 @@ Financial social media is flooded with engagement bait - weekly "everything is c
 | [A Wealth of Common Sense](https://awealthofcommonsense.com) | Ben Carlson (Ritholtz Wealth) | Market history, asset allocation & investor behavior |
 | [Musings on Markets](https://aswathdamodaran.blogspot.com) | Aswath Damodaran (NYU Stern) | Equity risk premiums, corporate valuation & earnings breakdowns |
 
-### Podcasts (10 Live RSS Feeds - 7 Global + 3 Chinese)
+### Podcasts (11 Live RSS Feeds - 7 Global + 4 Chinese)
 
 | Show | Hosts | Region | Focus |
 |---|---|---|---|
@@ -52,18 +52,20 @@ Financial social media is flooded with engagement bait - weekly "everything is c
 | **Animal Spirits** | Ben Carlson & Michael Batnick | Global | Markets, wealth management & behavioral finance |
 | **The Compound and Friends** | Josh Brown & Michael Batnick | Global | Weekly Wall Street roundtable |
 | **The Real Eisman Playbook** | Steve Eisman | Global | Equities, macro & market structure |
-| **知行小酒馆** | 有知有行 | CN | Asset allocation, long-term investing & wealth management |
-| **面基** | 面基主创 | CN | In-depth interviews with fund managers & practitioners |
-| **投资世界** | 投资世界主创 | CN | Global macro & cross-market investing conversations |
+| **声动早咖啡** | 声动活泼 | CN | Daily Chinese business, tech & macro briefing |
+| **商业就是这样** | 声动活泼 / 第一财经 | CN | Deep dives into companies, industries & macro trends |
+| **Gooaye 股癌** | 谢孟恭 (Gooaye) | CN | US equities, semiconductors & global market commentary |
+| **游庭皓的财经皓角** | 游庭皓 | CN | Daily global macro cycles, rates & cross-asset analysis |
 
-### YouTube Video Essays (4 Live Atom Feeds)
+### YouTube Video Essays (5 Live Atom Feeds)
 
 | Channel | Host | Region | Focus |
 |---|---|---|---|
 | [Patrick Boyle On Finance](https://www.youtube.com/@PBoyle) | Patrick Boyle | Global | Quantitative markets, financial history & macro breakdowns |
 | [Ben Felix](https://www.youtube.com/@BenFelixCSI) | Ben Felix (PWL Capital) | Global | Evidence-based investing & academic finance literature |
 | [The Plain Bagel](https://www.youtube.com/@ThePlainBagel) | Richard Coffin, CFA | Global | Objective financial literacy & market mechanics |
-| [小Lin说](https://www.youtube.com/@xiao_lin_shuo) | Lindsay | CN | Accessible global macroeconomics & financial event analysis |
+| [小Lin说](https://www.youtube.com/channel/UCilwQlk62k1z7aUEZPOB6yw) | Lindsay | CN | Accessible global macroeconomics & financial event analysis |
+| [美投讲美股](https://www.youtube.com/channel/UCBUH38E0ngqvmTqdchWunwQ) | 美投君 | CN | US equities, earnings & macro research |
 
 ### FinTwit / X Analysts (12 Curated Handles)
 
@@ -129,7 +131,7 @@ node scripts/prepare-digest.js --live --region=cn
 follow-finance/
 ├── SKILL.md                          # Agent Skills entry point & workflow contract
 ├── config/
-│   ├── default-sources.json          # 33 live-verified finance sources
+│   ├── default-sources.json          # 35 live-verified finance sources
 │   └── config-schema.json            # ~/.follow-finance/config.json schema
 ├── prompts/                          # Customizable remix & bilingual translation prompts
 ├── scripts/
